@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Expense | Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h2>Welcome, <span id="user"></span></h2>
+  <button onclick="logout()">Logout</button>
+</header>
+
+<div class="container">
+
+  <h3>Add Expense</h3>
+  <input type="text" id="title" placeholder="Expense Title">
+  <input type="number" id="amount" placeholder="Amount">
+  <input type="date" id="date">
+  <button onclick="addExpense()">Add Expense</button>
+
+  <h3>Total: ₹<span id="total">0</span></h3>
+
+  <div class="filter-section">
+    <h3>Filter by Date</h3>
+    <input type="date" id="fromDate">
+    <input type="date" id="toDate">
+    <button onclick="filterByDate()">Filter</button>
+    <button onclick="resetFilter()">Reset</button>
+  </div>
+
+  <h3>Monthly Expense Chart</h3>
+  <canvas id="expenseChart"></canvas>
+
+  <ul id="list"></ul>
+
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
